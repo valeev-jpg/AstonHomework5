@@ -7,22 +7,22 @@ import adapter.AdapterMain;
 
 public class Main {
     public static void main(String[] args) {
-        System.out.println("=== Паттерн: strategy ===");
+        System.out.println("Паттерн: strategy");
         StrategyMain.main(args);
 
-        System.out.println("\n=== Паттерн: chain ===");
+        System.out.println("\nПаттерн: chain");
         ChainMain.main(args);
 
-        System.out.println("\n=== Паттерн: builder ===");
+        System.out.println("\nПаттерн: builder");
         BuilderMain.main(args);
 
-        System.out.println("\n=== Паттерн: proxy ===");
+        System.out.println("\nПаттерн: proxy");
         ProxyMain.main(args);
 
-        System.out.println("\n=== Паттерн: decorator ===");
+        System.out.println("\nПаттерн: decorator");
         DecoratorMain.main(args);
 
-        System.out.println("\n=== Паттерн: adapter ===");
+        System.out.println("\nПаттерн: adapter");
         AdapterMain.main(args);
     }
 }
